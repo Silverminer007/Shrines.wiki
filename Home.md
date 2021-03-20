@@ -21,7 +21,7 @@
 ### You don't like something on the Structures? Here you can get help
 - Take a look at the config of this Mod. There you can change settings of every structure of this mod
 - The config doesn't help:
-> - Go to the [discord support server](https://discord.gg/wmGKzZcDbw) and say what you don't like. May there is someone else who had this problem and can help you
+> - Go to the [discord support server](https://discord.gg/wmGKzZcDbw) and read the FAQ. If you can't get help feel free to ask on support channel
 > - Create an issue (or a pull request) here on GitHub to note us to change this. The best would be you fix this by yourself and we only have to publish this
 
 ### You don't see enough structures in this mod? No problem:
