@@ -2,7 +2,7 @@
 
 ## This mod adds some new structures to Minecraft.
 [Download this mod here](https://www.curseforge.com/minecraft/mc-mods/shrines-structures)
-### Here is a list of Structures of this mod. Go to the links to see some information and images
+### Here is a list of Structures of this mod
 
 - Harbour
 - Infested Prison
