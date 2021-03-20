@@ -1,7 +1,7 @@
 ## Welcome to the Shrines wiki!
 
 ## This mod adds some new structures to Minecraft.
-[Test](https://media.forgecdn.net/attachments/322/44/2020-11-10_15.png)
+[Download this mod here](https://www.curseforge.com/minecraft/mc-mods/shrines-structures)
 ### Here is a list of Structures of this mod. Go to the links to see some information and images
 
 - Harbour
