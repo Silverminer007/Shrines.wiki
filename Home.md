@@ -18,7 +18,7 @@
 - Nether Pyramid
 - Player House
 - Guardian Meeting
--End temple
+- End temple
 
 ### You don't like something on the Structures? Here you can get help
 - Take a look at the config of this Mod. There you can change settings of every structure of this mod
