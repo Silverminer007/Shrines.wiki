@@ -67,17 +67,29 @@ Here you have to decide:
 5.7 Create in each of these folder a file named |name of the structure|.txt and copy in this file the default config 
 
 > Seed:0
+>
 > Generate:true
+>
 > Spawn Chance:0.6
+>
 > Needs Ground:true
+>
 > Distance:50
+>
 > Seperation:8
+>
 > #Put in here all biomes that you want your structure to spawn in. DEFAULT and ALL are also supported; Sepperate them by ","
+>
 > Biome Categories:[DEFAULT]
+>
 > #Put here all biomes that you want your structure NOT to spawn in. Use minecraft name keys
+>
 > Biome Blacklist:[]
+>
 > Use Random Varianting:true
+>
 > Pieces:
+>
 > [|name of your structure|, [0,0,0]]
 
 5.8 Make sure to change seed (See Commands/5.1 for more information) and |name of your structure|
