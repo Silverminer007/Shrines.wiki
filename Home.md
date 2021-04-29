@@ -17,6 +17,8 @@
 - Water Shrine
 - Nether Pyramid
 - Player House
+- Guardian Meeting
+-End temple
 
 ### You don't like something on the Structures? Here you can get help
 - Take a look at the config of this Mod. There you can change settings of every structure of this mod
@@ -26,3 +28,4 @@
 
 ### You don't see enough structures in this mod? No problem:
 - Build your own structures in your world and send them to me to become in the mod
+- Add your own [custom structures]() (coming soon)
