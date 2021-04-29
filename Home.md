@@ -28,4 +28,4 @@
 
 ### You don't see enough structures in this mod? No problem:
 - Build your own structures in your world and send them to me to become in the mod
-- Add your own [custom structures]() (coming soon)
+- Add your own [custom structures](https://github.com/Silverminer007/Shrines/wiki/Adding-Custom-Structures) (coming soon)
