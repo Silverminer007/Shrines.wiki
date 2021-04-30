@@ -18,7 +18,7 @@ Here you have to decide:
 5. Use the command "/shrines-structures" to add your structures
 
 5.1. Add the structure with "/shrines-structures add |name of your structure| |seed|", while |name of your structure should be replaced with the name of step 2 and |seed| with an integer (The seed decides where your structure will be placed in the world, but don't car eabout it and set it to any random value)
-!IMPORTANT! Never use two time the same seed. This would cause the structures to appear in each other
+!IMPORTANT! Never use two time the same seed. This would cause the structures to appear in each other ([More Information1](https://en.wikipedia.org/wiki/Pseudorandomness), [More Information2](https://en.wikipedia.org/wiki/Random_seed))
 
 5.2. Type "/shrines-structures query" to see a full list of custom structures that you've added
 
