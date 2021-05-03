@@ -64,7 +64,7 @@ Here you have to decide:
 
 5.5 Restart Minecraft to create needed files
 
-5.9 Copy the *.nbt files in the associated folder and rename them to resource.nbt
+5.6 Copy the *.nbt files in the associated folder and rename them to resource.nbt
 
 6.0 Restart your Minecarft again. Your structures should now appear in new worlds (test with "/locate shrines:|name of your structure|")
 
