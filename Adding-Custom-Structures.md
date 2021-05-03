@@ -15,6 +15,8 @@ Here you have to decide:
 
 ### Commands
 
+!!!Note!!! For experienced users may the command help is enough. To get the help type "/help shrines-structures"
+
 5. Use the command "/shrines-structures" to add your structures
 
 5.1. Add the structure with "/shrines-structures add |name of your structure| |seed|"
