@@ -7,24 +7,28 @@ To add a custom structure using the [Shrines mod](https://www.curseforge.com/min
 1. First build your structure!
 2. Decide how your structure should be named
 3. Export your structure to a file using structure-blocks (vanilla)
-4. Start minecraft at least one time with the latest version of the mod
+4. For the mod to work, minecraft must have been started at least one time with the latest version of the mod (quit game)
 
 Here you have to decide:
 - Do you want to add the structure manually via filesystem
 - Do you want to add them via using commands
 
-### Commands
+### Commands way
 
-!!!Note!!! For experienced users may the command help is enough. To get the help type "/help shrines-structures"
+!!!Note!!! For experienced users the command help might be sufficient to understand. To get the help type "/help shrines-structures"
 
 5. Use the command "/shrines-structures" to add your structures
 
 5.1. Add the structure with "/shrines-structures add |name of your structure| |seed|"
-|name of your structure should be replaced with the name of step 2
+
+|name| of your structure should be replaced with the name chosen in step 2 above
+
 |seed| is optional and should be replaced with an integer (The seed decides where your structure will be placed in the world, but don't care about it and set it to any random value)
-!IMPORTANT! Never use two time the same seed. This would cause the structures to appear in each other ([More Information1](https://en.wikipedia.org/wiki/Pseudorandomness), [More Information2](https://en.wikipedia.org/wiki/Random_seed))
+
+!IMPORTANT! Never use same seed twice. This would cause the structures to appear in each other ([More Information1](https://en.wikipedia.org/wiki/Pseudorandomness), [More Information2](https://en.wikipedia.org/wiki/Random_seed))
 
 5.2. Type "/shrines-structures query" to see a full list of custom structures that you've added
+Your name chosen in step 2 should be shown.
 
 5.3. Type "/shrines-structures query |name of your structure|" to see the actual configuration of your structure
 
@@ -34,21 +38,21 @@ Here you have to decide:
 
 |value| is the value beloning to the |option| above. Only same types as default are supported (e.g. an integer can't be set to an boolean or an string can't be set to an integer)
 
-6. Restart your Minecraft
+6. Restart your Minecraft (Quit game)
 
 7. Navigate to your Minecarft Directory ([Help](https://help.minecraft.net/hc/en-us/articles/360035131551-Where-are-Minecraft-files-stored-))
 
 8. Open up the directory "shrines-saves"
 
-9. Check weather the structure was setted up correctly. Here should now be a file called "structures.txt" and a folder "shrines"
+9. Check if the structure was set up correctly. There should now be a file called "structures.txt" and a folder "shrines" in this directory.
 
-10. Open now the folder "shrines". Here should be a folder with the name of your structure. Open this up
+10. Now open the folder "shrines". There should be a folder with the name of your structure. Open this up
 
-11. Here is a file with the name of your structure. Here you could change any settings. Search for "Pieces:". After this line there should be a line "[resource, [0,0,0]]"
+11. There is a file with the name of your structure. Here you could change any settings. Search for "Pieces:". After this line there should be a line "[resource, [0,0,0]]"
 
-12. Change "resource" to the name of your exported *.nbt file (Without extension)
+12. Change "resource" to the name of your exported *.nbt file from step 3 above (Without extension)
 
-13. Put your *.nbt file next to the |name of your structure|.txt file (You should have a copy of this everytime to prevent data loss because of bugs)
+13. Copy your *.nbt file next to the |name of your structure|.txt file (You should have a copy of your structure elsewhere to prevent data loss because of bugs)
 
 14. Restart your Minecarft again. Your structures should now appear in new worlds (test with "/locate shrines:|name of your structure|")
 
