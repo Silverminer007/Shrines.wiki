@@ -64,7 +64,7 @@ Your name chosen in step 2 should be shown.
 
 5.2 open up the directory "shrines-saves"
 
-5.3 create here a file named "structures.txt" (If it doesn't already exists)
+5.3 there create a file named "structures.txt" (If it doesn't already exists)
 
 5.4 Put in each line of the file a name of a new structure (lower-case, no special character, no brackets)
 
@@ -76,6 +76,6 @@ Your name chosen in step 2 should be shown.
 
 ### Multiple .nbt files
 
-To have multiple .nbt files in one structure isn't hard to do. You have to add one line (for each additional file) to your config file of the structure. Search there for the option "Pieces:". After this line, there should be a line named "[resource, [0,0,0]]". Add a ";" at the end of this token to mark, that there is one more possible file. Copy this token behind the ";" as much as you have structure pieces (The count of *.nbt files). Change "resource" for each line to the name of one of your .nbt files. Make sure that the last line doesn't have a ";". That would cause syntax errors
+Having multiple .nbt files in one structure isn't hard to do. You have to add one line (for each additional file) to your config file of the structure. Search there for the option "Pieces:". After this line, there should be a line named "[resource, [0,0,0]]". Add a ";" at the end of this token to mark, that there is one more possible file. Copy this token behind the ";" as much as you have structure pieces (The count of *.nbt files). Change "resource" for each line to the name of one of your .nbt files. Make sure that the last line doesn't have a ";". That would cause syntax errors
 
 The content of the second brackets ([0,0,0]) is an offset position from the original generation position, so you can adjust the distance between the .nbt files. (Note that it isn't the 'distance' between them, but it helps to create the correct distance between them)
