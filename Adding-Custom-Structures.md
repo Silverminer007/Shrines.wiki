@@ -2,6 +2,10 @@
 
 You'd love to see your own structures appear in new worlds? We've got your back!
 
+Relations:
+- [The Command](https://github.com/Silverminer007/Shrines/wiki/Adding-custom-Structure:-The-Command)
+- [An example](https://github.com/Silverminer007/Shrines/wiki/Adding-Custom-Structures:-Example-structure)
+
 To add a custom structure using the [Shrines mod](https://www.curseforge.com/minecraft/mc-mods/shrines-structures) there are two ways, but both start same:
 
 1. First build your structure!
