@@ -38,6 +38,8 @@ In last chapter got over how to add a custom structure. There was a list with th
 
 ***
 
+### Multiple pieces of a structure
+
 Now were done adding our own structure to Minecarft worlds! Actually we can add small structures and make them appear in our worlds. But what if we have bigger structures? To do this, we have to add multiple pieces to our structure that all have different offsets and points on different piece files (*.nbt files), but all in order:
 
 1. First you have your big structure. Export this to *nbt files. You will note, that structure that are at least one dimension larger that 48x48x48 can't be saved in one file. So you have to save it in two files. It's important that you remember the distance between the two bottom-left-front structure blocks. Later this will be called "offset"
