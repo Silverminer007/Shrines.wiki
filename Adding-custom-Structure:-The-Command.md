@@ -71,6 +71,10 @@ Now that we know addding the new structure "giant_flower" was successful we want
 > - There is an special feature of this mod called "random varianting". This can turn this on and off. Random varianting replaces in the one structure oak_planks with spruce_planks and in an other oak_planks with jungle_planks and so on
 > - The value is a bool (true/false)
 
+**ignore_air**
+> - This option idicated wether all air in the structure resource should be forced to be air
+> - The value is a bool (true/false)
+
 **categories**
 > - This is a list of possible Biome CATEGORIES for the structure to spawn in.
 > - Possible Categories are [NONE,TAIGA,EXTREME_HILLS,JUNGLE,MESA,PLAINS,SAVANNA,ICY,THEEND,BEACH,FOREST,OCEAN,DESERT,RIVER,SWAMP,MUSHROOM,NETHER]. Special values, that only can be used alone are ["ALL", "DEFAULT"]. ALL means every possible category and DEFAULT means [FOREST,PLAINS,TAIGA]
@@ -95,6 +99,8 @@ We want to change the seed of "giant_flower" to "87654320893", so we use `/shrin
 "giant_flower" is a flower so we want it to have a solid ground so we use `/shrines-structures configure giant_flower needs_ground true`
 
 "giant_flower" should have a green main color everytime, so we disable "random varianting" by using `/shrines-structures configure giant_flower use_random_varianting false`
+
+"giant_flower" is a flower, so on the down side there is much air, that would cause unnatural look, so we'll disable this suing `/shrines-structures configure giant_flower ignore_air true`
 
 We want "giant_flower" to spawn in Forests, but not in Drak Forests, so we first add FOREST to the whitelist and then add "minecraft:dark_forest_hills" and "minecarft:dark_forest" to the blacklist. `/shrines-structures configure giant_flower categories FOREST` and `/shrines-structures configure giant_flower blacklist [minecraft:dark_forest_hills,minecarft:dark_forest]`
 
