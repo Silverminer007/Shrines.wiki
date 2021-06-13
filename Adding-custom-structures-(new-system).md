@@ -1,4 +1,6 @@
-# Adding custom structures (new)
+# Adding custom structures
+**Note: This tutorial explains how to add custom structures by using commands. You can either add it so, by directly adding and modifing files or what's the easiest, using the GUI (Press "k" in client worlds [rebindable])**
+
 You'd love to see your own structures appear in new worlds? We've got your back!
 
 1. First start Minecraft with the latest version of this [mod](https://www.curseforge.com/minecraft/mc-mods/shrines-structures)
