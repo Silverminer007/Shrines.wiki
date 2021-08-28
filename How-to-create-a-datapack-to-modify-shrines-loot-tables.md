@@ -32,4 +32,6 @@ In the subfolder directory ‘data/shrines/loot_tables/chests’, you can now ad
 
 To change balloons loot, create a file called ‘ballon.json’ in that folder and it will replace the original one. For other structures you can lookup the linked github side. Use the same name to change it.
 
+You can find the complete Datapack here: https://github.com/Silverminer007/My-Datapack/tree/main
+
 Hopefully everything works to you too! If not or you have further questions feel free to ask for help on discord(https://discord.gg/8pUpWCEUe2)
