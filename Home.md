@@ -1,5 +1,7 @@
 ## Welcome to the Shrines wiki!
 
+> This wiki is outdated. Please consider that content isn't right on recent version. For a wiki of the new versions please wiki our [new wiki](https://github.com/Silverminer007/MinecraftModsUpdateChecker/blob/master/wiki/SelectLanguage.md)
+
 ## This mod adds some new structures to Minecraft.
 [Download this mod here](https://www.curseforge.com/minecraft/mc-mods/shrines-structures)
 ### Here is a list of Structures of this mod
